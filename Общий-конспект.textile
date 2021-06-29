@@ -76,6 +76,7 @@ Navigation
 Components
 
 Nuxt.js может создавать компоненты, сам ищет их и подключает без необходимости ручного импорта в разделе script. Работает, если в nuxt.config.js параметр components: true
+
 <pre><code>
 <template>
   // components/Tutorial.vue
