@@ -69,7 +69,7 @@ https://ru.nuxtjs.org/docs/2.x/features/file-system-routing
 Navigation
 
 Вместо вьюшного &lt;RouterLink&gt;
-<NuxtLink to="/">Home page</NuxtLink>
+&lt;NuxtLink to="/"&gt;Home page&lt;/NuxtLink&gt;
 
 ------------------------------------------------
 
