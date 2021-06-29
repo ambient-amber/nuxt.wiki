@@ -1,0 +1,79 @@
+linting tools: eslint, prettier, lint staged files, StyleLint, CommitLint
+testing framework: Jest, Ava, WebdriverIO, Nightwatch
+development tools: jsconfig.json, Semantic Pull Requests, Dependabot
+
+------------------------------------------------
+continuous integration: gihub actions, travis CI, CircleCI
+
+Наиболее популярные — Jenkins и TeamCity.
+https://habr.com/ru/post/508216/
+------------------------------------------------
+
+> npx create-nuxt-app <project_name>
+> cd project_name
+> npm run dev
+
+------------------------------------------------
+
+Automatic Routes
+
+Используя vue нужно заполнять router.js
+Nuxt.js сам генерирует vue-router на основе файлов в директории pages.
+
+pages/
+--| user/
+-----| index.vue
+--| _slug/
+-----| comments.vue
+-----| index.vue
+--| users/
+-----| _id.vue
+
+router: {
+  routes: [
+		{
+			name: 'user',
+			path: '/user',
+			component: 'pages/user/index.vue'
+		},
+		{
+		    name: 'users-id',
+		    path: '/users/:id?',
+		    component: 'pages/users/_id.vue'
+		},
+		{
+		    name: 'slug',
+		    path: '/:slug',
+		    component: 'pages/_slug/index.vue'
+		},
+		{
+		    name: 'slug-comments',
+		    path: '/:slug/comments',
+		    component: 'pages/_slug/comments.vue'
+		}
+	]
+}
+
+_ используется для динамических путей.
+'/users/:id?' означает, что :id оционален. Чтобы сделать его обязательным, надо создать users/_id/index.vue
+
+As of Nuxt >= v2.13 there is a crawler installed that will now crawl your link tags and generate your dynamic routes based on those links.
+
+https://ru.nuxtjs.org/docs/2.x/features/file-system-routing
+
+------------------------------------------------
+
+Navigation
+
+Вместо вьюшного <RouterLink>
+<NuxtLink to="/">Home page</NuxtLink>
+
+------------------------------------------------
+
+Components
+
+Nuxt.js может создавать компоненты, сам ищет их и подключает без необходимости ручного импорта в разделе script. Работает, если в nuxt.config.js параметр components: true
+
+https://ru.nuxtjs.org/docs/2.x/directory-structure/components
+
+------------------------------------------------
