@@ -95,3 +95,14 @@ Assets directory
 https://ru.nuxtjs.org/docs/2.x/directory-structure/assets
 
 ------------------------------------------------
+
+Static directory
+
+Директория содержит файлы, которые вряд ли будут меняться, доступны по корневой ссылке.
+
+/static/robots.txt = http://localhost:3000/robots.txt
+/static/favicon.ico = http://localhost:3000/favicon.ico
+
+Может использоваться и для: robots.txt, sitemap.xml or CNAME (which is important for GitHub Pages deployment).
+
+------------------------------------------------
