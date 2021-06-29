@@ -76,7 +76,21 @@ Navigation
 Components
 
 Nuxt.js может создавать компоненты, сам ищет их и подключает без необходимости ручного импорта в разделе script. Работает, если в nuxt.config.js параметр components: true
+<pre><code>
+<template>
+  // components/Tutorial.vue
+  <Tutorial/>
+</template>
+</code></pre>
 
 https://ru.nuxtjs.org/docs/2.x/directory-structure/components
+
+------------------------------------------------
+
+Assets directory
+
+Содержит не компилируемые ресурсы: sass, images, fonts.
+
+https://ru.nuxtjs.org/docs/2.x/directory-structure/assets
 
 ------------------------------------------------
