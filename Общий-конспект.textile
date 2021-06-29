@@ -19,7 +19,9 @@ Automatic Routes
 
 Используя vue нужно заполнять router.js
 Nuxt.js сам генерирует vue-router на основе файлов в директории pages.
+
 <pre><code>
+pages/
 --| user/
 -----| index.vue
 --| _slug/
@@ -28,7 +30,6 @@ Nuxt.js сам генерирует vue-router на основе файлов в
 --| users/
 -----| _id.vue
 </code></pre>
-pages/
 
 <pre><code>
 router: {
@@ -58,7 +59,7 @@ router: {
 </code></pre>
 
 _ используется для динамических путей.
-'/users/:id?' означает, что :id оционален. Чтобы сделать его обязательным, надо создать users/_id/index.vue
+'/users/:id?' означает, что :id опционален. Чтобы сделать его обязательным, надо создать users/_id/index.vue
 
 As of Nuxt >= v2.13 there is a crawler installed that will now crawl your link tags and generate your dynamic routes based on those links.
 
