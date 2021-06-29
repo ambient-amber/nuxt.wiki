@@ -19,8 +19,7 @@ Automatic Routes
 
 Используя vue нужно заполнять router.js
 Nuxt.js сам генерирует vue-router на основе файлов в директории pages.
-
-pages/
+<pre><code>
 --| user/
 -----| index.vue
 --| _slug/
@@ -28,7 +27,10 @@ pages/
 -----| index.vue
 --| users/
 -----| _id.vue
+</code></pre>
+pages/
 
+<pre><code>
 router: {
   routes: [
 		{
@@ -53,6 +55,7 @@ router: {
 		}
 	]
 }
+</code></pre>
 
 _ используется для динамических путей.
 '/users/:id?' означает, что :id оционален. Чтобы сделать его обязательным, надо создать users/_id/index.vue
